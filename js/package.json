@@ -1,0 +1,12 @@
+{
+  "name": "rukkyhub-js",
+  "version": "1.0.0",
+  "description": "Official RukkyHub API JavaScript client",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "keywords": ["rukkyhub", "smm", "api", "vtu", "client"],
+  "engines": {
+    "node": ">=14"
+  }
+}

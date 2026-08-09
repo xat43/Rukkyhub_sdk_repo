@@ -1,0 +1,17 @@
+{
+    "name": "rukkyhub/php",
+    "description": "Official RukkyHub API PHP client",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["rukkyhub", "smm", "api", "vtu", "client"],
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Rukkyhub\\": "src/"
+        }
+    }
+}

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rukkyhub-sdk"
+version = "1.0.0"
+description = "Official RukkyHub API Python client"
+readme = "README.md"
+requires-python = ">=3.7"
+license = { text = "MIT" }
+authors = [{ name = "RukkyHub" }]
+keywords = ["rukkyhub", "smm", "api", "vtu", "client"]
+dependencies = ["requests>=2.20"]
+
+[tool.setuptools.packages.find]
+include = ["rukkyhub*"]
