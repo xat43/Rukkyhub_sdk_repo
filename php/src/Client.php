@@ -80,6 +80,15 @@ class Client
         return $this->request('add', array_merge(['service' => $service, 'link' => $link, 'quantity' => $quantity], $extra));
     }
 
+    public function addCustomComments(int $service, string $link, array $comments): array
+    {
+        return $this->request('add', [
+            'service' => $service,
+            'link' => $link,
+            'comments' => implode("\n", $comments),
+        ]);
+    }
+
     public function addBulk(array $orders): array
     {
         return $this->request('add_bulk', ['orders' => json_encode($orders)]);

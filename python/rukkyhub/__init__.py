@@ -49,6 +49,18 @@ class Rukkyhub:
     def add(self, service, link, quantity=1, **extra):
         return self.request("add", service=service, link=link, quantity=quantity, **extra)
 
+    def add_custom_comments(self, service, link, comments):
+        """Place a Custom Comments order.
+
+        Args:
+            service: Service ID (must be a Custom Comments type service).
+            link: Post URL.
+            comments: List of comment strings, or a single newline-separated string.
+        """
+        if isinstance(comments, (list, tuple)):
+            comments = "\n".join(comments)
+        return self.request("add", service=service, link=link, comments=comments)
+
     def add_bulk(self, orders):
         return self.request("add_bulk", orders=orders)
 

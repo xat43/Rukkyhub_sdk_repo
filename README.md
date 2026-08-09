@@ -50,6 +50,16 @@ print_r($balance);
 $order = $client->add(123, 'https://example.com', 1000);
 echo "Order ID: " . $order['order'] . "\n";
 
+// Place a Custom Comments order (one comment per line)
+$commentOrder = $client->addCustomComments(4519, 'https://instagram.com/post/123', [
+    'Great post!',
+    'Love this content',
+    'Keep it up',
+    'Very inspiring',
+    'Thanks for sharing',
+]);
+echo "Order ID: " . $commentOrder['order'] . "\n";
+
 // Check order status
 $status = $client->status($order['order']);
 print_r($status);
@@ -92,6 +102,16 @@ console.log(balance);
 
 const order = await client.add(123, 'https://example.com', 1000);
 console.log('Order ID:', order.order);
+
+// Place a Custom Comments order
+const commentOrder = await client.addCustomComments(4519, 'https://instagram.com/post/123', [
+  'Great post!',
+  'Love this content',
+  'Keep it up',
+  'Very inspiring',
+  'Thanks for sharing',
+]);
+console.log('Order ID:', commentOrder.order);
 ```
 
 ### Browser (ESM)
@@ -128,6 +148,14 @@ print(client.balance())
 
 order = client.add(service=123, link="https://example.com", quantity=1000)
 print("Order ID:", order["order"])
+
+# Place a Custom Comments order
+comment_order = client.add_custom_comments(
+    service=4519,
+    link="https://instagram.com/post/123",
+    comments=["Great post!", "Love this content", "Keep it up", "Very inspiring", "Thanks for sharing"],
+)
+print("Order ID:", comment_order["order"])
 ```
 
 ---

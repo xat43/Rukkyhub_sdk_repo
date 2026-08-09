@@ -57,6 +57,10 @@ class Rukkyhub {
     return this.request('add', { service, link, quantity, ...extra });
   }
 
+  addCustomComments(service, link, comments) {
+    return this.request('add', { service, link, comments: Array.isArray(comments) ? comments.join('\n') : comments });
+  }
+
   addBulk(orders) { return this.request('add_bulk', { orders: JSON.stringify(orders) }); }
 
   status(order) { return this.request('status', { order }); }
