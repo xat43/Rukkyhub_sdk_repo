@@ -2,11 +2,11 @@
 
 Official client libraries for the [RukkyHub API](https://rukkyhub.com). All SDKs talk to a single endpoint (`POST /api/v1`) using the `X-API-KEY` header and an `action`-based request pattern.
 
-| Language | Install | Docs |
-| --- | --- | --- |
-| PHP | `composer require rukkyhub/php` | [PHP](#php) |
-| JavaScript | `npm install rukkyhub-js` | [JavaScript](#javascript) |
-| Python | `pip install rukkyhub-sdk` | [Python](#python) |
+| Language | Install (registry) | Install (from this repo) | Docs |
+| --- | --- | --- | --- |
+| PHP | `composer require rukkyhub/php` | see [PHP](#php) | [PHP](#php) |
+| JavaScript | `npm install rukkyhub-js` | `npm install github:xat43/Rukkyhub_sdk_repo` | [JavaScript](#javascript) |
+| Python | `pip install rukkyhub-sdk` | `pip install git+https://github.com/xat43/Rukkyhub_sdk_repo.git` | [Python](#python) |
 
 > **API endpoint:** `https://rukkyhub.com/api/v1`
 > Full reference: https://rukkyhub.com/developers/api-reference
@@ -21,7 +21,16 @@ Official client libraries for the [RukkyHub API](https://rukkyhub.com). All SDKs
 
 ## PHP
 
+### Via Packagist (once published)
+
 ```bash
+composer require rukkyhub/php
+```
+
+### Via this GitHub repo
+
+```bash
+composer config repositories.rukkyhub vcs https://github.com/xat43/Rukkyhub_sdk_repo.git
 composer require rukkyhub/php
 ```
 
@@ -60,8 +69,16 @@ $client = new Client('YOUR_API_KEY', 'https://your-domain.com/api/v1');
 
 ## JavaScript
 
+### Via npm (once published)
+
 ```bash
 npm install rukkyhub-js
+```
+
+### Via this GitHub repo
+
+```bash
+npm install github:xat43/Rukkyhub_sdk_repo
 ```
 
 ### Node.js (CommonJS)
@@ -90,8 +107,16 @@ const client = new Rukkyhub('YOUR_API_KEY');
 
 ## Python
 
+### Via PyPI (once published)
+
 ```bash
 pip install rukkyhub-sdk
+```
+
+### Via this GitHub repo
+
+```bash
+pip install git+https://github.com/xat43/Rukkyhub_sdk_repo.git
 ```
 
 ```python
